@@ -1,30 +1,42 @@
 ---
 title: "Sobre"
-description: "Percurso profissional, foco técnico e qualificações."
+description: "Segurança ofensiva, operações Red Team e informática forense."
 ---
 
-## Engenharia de cibersegurança e investigação digital
+## Profissional de cibersegurança com experiência de investigação
 
-Sou engenheiro informático, com foco em penetration testing, investigação de segurança e informática forense. O meu trabalho combina análise técnica prática com uma abordagem metódica à identificação de vulnerabilidades, avaliação do seu impacto e comunicação de medidas de mitigação.
+Sou profissional de cibersegurança, com formação em Engenharia Informática e experiência na área da aplicação da lei. O meu percurso combina segurança ofensiva, investigação técnica e uma abordagem prática ao funcionamento dos sistemas perante atividades maliciosas.
 
-A experiência profissional inclui investigação de informática forense e análise de prova digital, em paralelo com o desenvolvimento contínuo de competências em segurança ofensiva.
+Exerço funções na **Guarda Nacional Republicana (GNR)**, com experiência profissional em **Informática Forense e investigação criminal**. Esta componente confere-me uma perspetiva investigativa sobre incidentes de segurança, técnicas utilizadas por atacantes, artefactos digitais e análise suportada por evidência.
 
-## Áreas de especialização
+## Segurança ofensiva e investigação
 
-- Testes de segurança a aplicações web e infraestruturas
-- Avaliações de segurança de Active Directory
-- Técnicas de Red Team e simulação de adversários
-- Informática forense e análise técnica relacionada com incidentes
-- Investigação de segurança e desenvolvimento de ferramentas
+O meu principal foco é **Offensive Security, operações Red Team e Adversary Emulation**. Interessa-me particularmente compreender os sistemas em profundidade, desenvolver capacidades ofensivas e investigar técnicas de ataque atuais.
 
-## Certificações e formação especializada
+- Operações Red Team e Adversary Emulation
+- Penetration Testing interno e externo
+- Active Directory e segurança Windows
+- Exploit Development e técnicas de Evasion
+- Frameworks de Command and Control (C2)
+- Segurança de aplicações Web e APIs
+- Windows Internals, programação de baixo nível e process injection
 
-- Offensive Security Certified Professional (OSCP)
-- Certified Penetration Testing Specialist (CPTS) — Hack The Box
-- Certified Red Team Operator (CRTO) — Zero-Point Security
-- Decryption Advanced — ECTEG
-- Lawful Decryption Train the Trainers — CEPOL
+## Ferramentas e tecnologias
 
-## Princípios de trabalho
+**Programação e scripting:** C, C++, Python, PowerShell e Bash.
 
-Âmbito claramente definido, metodologia documentada, conclusões suportadas por evidência e recomendações práticas. Todos os testes são realizados mediante autorização expressa e regras de atuação acordadas.
+**Plataformas:** Windows, Linux e Kali Linux.
+
+**Ferramentas de segurança:** Burp Suite, Nmap, Metasploit, Impacket, BloodHound, Hashcat, Sliver e Adaptix.
+
+## Certificações
+
+- **OSCP** — OffSec Certified Professional
+- **CPTS** — Certified Penetration Testing Specialist, Hack The Box
+- **CRTO** — Certified Red Team Operator, Zero-Point Security
+
+## Abordagem
+
+Valorizo a profundidade técnica, metodologias reproduzíveis e comunicação clara. Seja na avaliação de uma aplicação, de um ambiente Active Directory ou de um endpoint, o objetivo é produzir conclusões suportadas por evidência que permitam compreender a exposição e melhorar a segurança.
+
+Todas as avaliações de segurança independentes são realizadas mediante autorização expressa e âmbito previamente acordado.
