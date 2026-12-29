@@ -1,23 +1,21 @@
 ---
 title: "About"
-description: "Offensive security, Red Team operations and digital forensics."
+description: "Offensive security, Red Team operations and technical research."
 layout: about
 
 ---
 
-## Cybersecurity professional with an investigative background
+## Cybersecurity professional focused on offensive security
 
-I am a cybersecurity professional with a background in Computer Science and experience in law enforcement. My work brings together offensive security, technical investigation and a practical understanding of how systems behave under attack.
+I am a cybersecurity professional with a degree in **Computer Engineering**, focused on offensive security, technical analysis and understanding how systems behave under attack. I combine a hands-on approach to security assessments with a continuous interest in research and the development of offensive capabilities.
 
-I currently serve in the **Portuguese National Republican Guard (GNR)**, with professional experience in **Digital Forensics and criminal investigations**. This background gives me an investigative perspective on security incidents, attacker techniques, digital artefacts and evidence-led analysis.
-
-## Offensive security & research
+## Offensive Security & research
 
 My main focus is **Offensive Security, Red Team Operations and Adversary Emulation**. I am particularly interested in understanding systems at a deeper level, developing offensive capabilities and researching modern attack techniques.
 
 - Red Team Operations and Adversary Emulation
 - Internal and External Penetration Testing
-- Active Directory and Windows Security
+- Active Directory and Windows environment assessments
 - Exploit Development and Evasion Techniques
 - Command and Control (C2) Frameworks
 - Web Application and API Security
@@ -39,6 +37,6 @@ My main focus is **Offensive Security, Red Team Operations and Adversary Emulati
 
 ## Approach
 
-I value technical depth, repeatable methodology and clear communication. Whether assessing an application, an Active Directory environment or an endpoint, the objective is to produce evidence-based findings that help teams understand exposure and improve security.
+I value technical depth, repeatable methodologies and clear communication. Whether assessing an application, an Active Directory environment or an infrastructure, the goal is to identify realistic attack paths, demonstrate their impact and deliver evidence-based findings that help reduce risk.
 
-All independent security assessments are performed with explicit authorisation and an agreed scope.
+All security assessments are performed with explicit authorisation and a clearly agreed scope.
