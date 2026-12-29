@@ -1,0 +1,61 @@
+{{ define "title" }}Marcelo Bregieira | Cybersecurity Engineer{{ end }}
+{{ define "main" }}
+{{ $pt := eq site.Language.Lang "pt" }}
+<main class="portfolio-home">
+  <header class="portfolio-nav">
+    <a class="brand" href="{{ "/" | relLangURL }}"><span class="brand-mark">MB</span><span>MARCELO BREGIEIRA</span></a>
+    <nav aria-label="Main navigation">
+      <a href="{{ if $pt }}/pt/about/{{ else }}/about/{{ end }}">{{ if $pt }}Sobre{{ else }}About{{ end }}</a>
+      <a href="#services">{{ if $pt }}Serviços{{ else }}Services{{ end }}</a>
+      <a href="#work">{{ if $pt }}Trabalho{{ else }}Work{{ end }}</a>
+      <a href="/posts/">{{ if $pt }}Blog{{ else }}Blog{{ end }}</a>
+      <a href="#contact">{{ if $pt }}Contacto{{ else }}Contact{{ end }}</a>
+    </nav>
+    <div class="language-switch"><a class="{{ if not $pt }}active{{ end }}" href="/">EN</a><span>/</span><a class="{{ if $pt }}active{{ end }}" href="/pt/">PT</a></div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="status-dot"></span>{{ if $pt }}ENGENHEIRO DE CIBERSEGURANÇA · PENETRATION TESTER{{ else }}CYBERSECURITY ENGINEER · PENETRATION TESTER{{ end }}</p>
+      <h1>{{ if $pt }}A encontrar falhas.<br><span>A reforçar defesas.</span>{{ else }}Finding weaknesses.<br><span>Building resilience.</span>{{ end }}</h1>
+      <p class="hero-intro">{{ if $pt }}Apoio organizações a identificar e compreender riscos de segurança através de avaliações técnicas, penetration testing e investigação de segurança.{{ else }}I help organisations identify and understand security risks through technical assessments, penetration testing and security research.{{ end }}</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="mailto:mbregieira@hotmail.com?subject=Security%20assessment%20enquiry">{{ if $pt }}Hire me <span>↗</span>{{ else }}Hire me <span>↗</span>{{ end }}</a>
+        <a class="button button-secondary" href="#work">{{ if $pt }}Ver trabalho{{ else }}View my work{{ end }} <span>↓</span></a>
+      </div>
+      <div class="hero-meta"><span>PORTUGAL</span><i></i><span>{{ if $pt }}DISPONÍVEL PARA PROJETOS SELECIONADOS{{ else }}AVAILABLE FOR SELECTED PROJECTS{{ end }}</span></div>
+    </div>
+    <div class="terminal" aria-label="Animated terminal demonstration">
+      <div class="terminal-top"><div class="terminal-lights"><i></i><i></i><i></i></div><span>marcelo@security: ~</span><span class="terminal-tag">SESSION / 001</span></div>
+      <div class="terminal-body">
+        <div class="terminal-line"><b>┌──(marcelo㉿security)-[~]</b></div>
+        <div class="terminal-line"><b>└─$</b> <span id="typed-command"></span><span class="cursor">▋</span></div>
+        <div id="terminal-output" class="terminal-output"></div>
+        <div class="terminal-prompt"><b>└─$</b> <span class="prompt-idle">_</span></div>
+      </div>
+      <div class="terminal-bottom"><span><i></i> {{ if $pt }}AMBIENTE DE DEMONSTRAÇÃO{{ else }}DEMO ENVIRONMENT{{ end }}</span><span>UTF-8 · 80×24</span></div>
+    </div>
+  </section>
+
+  <section class="expertise-strip" id="services">
+    <div><span>01</span><strong>{{ if $pt }}Penetration Testing{{ else }}Penetration Testing{{ end }}</strong></div>
+    <div><span>02</span><strong>Active Directory</strong></div>
+    <div><span>03</span><strong>Red Team</strong></div>
+    <div><span>04</span><strong>Security Research</strong></div>
+  </section>
+
+  <section class="work-section" id="work">
+    <div class="section-heading"><div><p class="eyebrow">// SELECTED WORK</p><h2>{{ if $pt }}Investigação & conhecimento{{ else }}Research & knowledge{{ end }}</h2></div><a href="/posts/">{{ if $pt }}Todos os artigos{{ else }}All articles{{ end }} ↗</a></div>
+    <div class="work-grid">
+      <a class="work-card" href="/posts/"><span class="card-index">01 / WRITING</span><h3>{{ if $pt }}Artigos técnicos{{ else }}Technical writing{{ end }}</h3><p>{{ if $pt }}Notas técnicas, metodologias e aprendizagens práticas em cibersegurança.{{ else }}Technical notes, methodologies and hands-on cybersecurity learnings.{{ end }}</p><span class="card-link">{{ if $pt }}Explorar artigos{{ else }}Explore articles{{ end }} ↗</span></a>
+      <a class="work-card" href="/about/"><span class="card-index">02 / PROFILE</span><h3>{{ if $pt }}Experiência & competências{{ else }}Experience & expertise{{ end }}</h3><p>{{ if $pt }}Percurso profissional, áreas de especialização e certificações.{{ else }}Professional background, areas of expertise and certifications.{{ end }}</p><span class="card-link">{{ if $pt }}Conhecer percurso{{ else }}View profile{{ end }} ↗</span></a>
+      <a class="work-card" href="mailto:mbregieira@hotmail.com?subject=Report%20sample%20request"><span class="card-index">03 / REPORTS</span><h3>{{ if $pt }}Relatórios demonstrativos{{ else }}Sample reports{{ end }}</h3><p>{{ if $pt }}Exemplos anonimizados de entregáveis e comunicação de risco.{{ else }}Illustrative examples of deliverables and risk communication.{{ end }}</p><span class="card-link">{{ if $pt }}Solicitar exemplos{{ else }}Request samples{{ end }} ↗</span></a>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact"><div><p class="eyebrow">// HAVE A PROJECT IN MIND?</p><h2>{{ if $pt }}Vamos falar sobre segurança.{{ else }}Let's talk security.{{ end }}</h2></div><a class="button button-primary" href="mailto:mbregieira@hotmail.com">{{ if $pt }}Entrar em contacto{{ else }}Get in touch{{ end }} ↗</a></section>
+  <footer class="portfolio-footer"><span>© {{ now.Year }} Marcelo Bregieira</span><span>{{ if $pt }}Cibersegurança · Investigação · Conhecimento{{ else }}Cybersecurity · Research · Knowledge{{ end }}</span><a href="mailto:mbregieira@hotmail.com">EMAIL ↗</a></footer>
+</main>
+{{ end }}
+{{ define "css" }}<link rel="stylesheet" href="{{ "css/portfolio.css" | relURL }}">{{ end }}
+{{ define "js" }}<script defer src="{{ "js/terminal.js" | relURL }}"></script>{{ end }}
