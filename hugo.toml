@@ -58,3 +58,6 @@ reorderShares = [""]
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+
+[params.Advanced]
+customCSS = ["css/content.css"]
