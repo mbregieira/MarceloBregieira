@@ -1,5 +1,15 @@
 {{ define "title" }}{{ .Title }} | Marcelo Bregieira{{ end }}
 {{ define "main" }}
+{{ $posts := .Pages.ByDate.Reverse }}
+{{ if and (eq site.Language.Lang "pt") (eq (len $posts) 0) }}
+  {{ range site.Sites }}
+    {{ if eq .Language.Lang "en" }}
+      {{ with .GetPage "posts" }}
+        {{ $posts = .Pages.ByDate.Reverse }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
 <main class="content-shell">
   <div class="content-kicker">// MARCELO BREGIEIRA · {{ if eq site.Language.Lang "pt" }}PUBLICAÇÕES{{ else }}PUBLICATIONS{{ end }}</div>
   <section class="content-page">
@@ -7,7 +17,7 @@
     {{ with .Description }}<p class="page-description">{{ . }}</p>{{ end }}
     <div class="prose">{{ .Content }}</div>
     <div class="post-list">
-      {{ range .Pages.ByDate.Reverse }}
+      {{ range $posts }}
       <a class="post-row" href="{{ .RelPermalink }}"><span class="post-date">{{ .Date.Format "2006-01-02" }}</span><span><strong>{{ .Title }}</strong>{{ with .Description }}<small>{{ . }}</small>{{ end }}</span><span class="post-arrow">↗</span></a>
       {{ else }}
       <p class="empty-state">{{ if eq site.Language.Lang "pt" }}Ainda não existem artigos publicados.{{ else }}No articles have been published yet.{{ end }}</p>
