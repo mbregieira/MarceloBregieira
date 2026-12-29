@@ -1,5 +1,9 @@
 # baseURL = 'https://marcelobregieira.com/'
-languageCode = 'en-us'
+title = 'Marcelo Bregieira | Cybersecurity Engineer'
+theme = 'dream'
+languageCode = "en-us"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
 
 [languages.en]
 languageCode = "en-us"
@@ -10,10 +14,6 @@ weight = 1
 languageCode = "pt-pt"
 languageName = "Português"
 weight = 2
-title = 'Marcelo Bregieira | Cybersecurity Engineer'
-theme = 'dream'
-defaultContentLanguage = "en"
-enableRobotsTXT = true
 
 [params]
 # zenMode = false
@@ -36,7 +36,7 @@ motto = "Cybersecurity · Research · Knowledge"
 
 # utterancesRepo = ""
 
-email = "mbregieira@gmail.com"
+email = "mbregieira@hotmail.com"
 
 siteStartYear = 2024
 
