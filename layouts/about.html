@@ -1,0 +1,21 @@
+{{ define "title" }}{{ .Title }} | Marcelo Bregieira{{ end }}
+{{ define "main" }}
+{{ $pt := eq site.Language.Lang "pt" }}
+<main class="content-shell">
+  <div class="content-kicker">// {{ if $pt }}MARCELO BREGIEIRA · CIBERSEGURANÇA{{ else }}MARCELO BREGIEIRA · CYBERSECURITY{{ end }}</div>
+  <article class="content-page about-page">
+    <div class="about-layout">
+      <div class="about-photo-wrap">
+        <img class="about-photo" src="{{ "Y3Vyc29kaWdpdGFsZm9yZW5zZS4u.jpeg" | relURL }}" alt="Marcelo Bregieira">
+        <span class="about-photo-caption">MARCELO BREGIEIRA</span>
+      </div>
+      <div class="about-copy">
+        <h1>{{ .Title }}</h1>
+        {{ with .Description }}<p class="page-description">{{ . }}</p>{{ end }}
+        <div class="prose">{{ .Content }}</div>
+      </div>
+    </div>
+  </article>
+  <div class="content-bottom"><a href="{{ "/" | relLangURL }}">← {{ if $pt }}Voltar ao início{{ else }}Back to home{{ end }}</a><a href="mailto:mbregieira@hotmail.com">{{ if $pt }}Contactar{{ else }}Get in touch{{ end }} ↗</a></div>
+</main>
+{{ end }}
