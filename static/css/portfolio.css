@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
 :root{--bg:#080d14;--panel:#0d1622;--panel2:#101d2b;--line:#1d2c3d;--text:#edf4fa;--muted:#91a2b5;--green:#57e3ad;--cyan:#6bd5e8}
 html,body{background:var(--bg)!important;color:var(--text)!important;font-family:Manrope,system-ui,sans-serif}
+body>nav{display:none!important}
 body #dream-global-bg,body>div.flip-container .back,body>div.flip-container footer{display:none!important}
 body>div.flip-container,body>div.flip-container .flipper,body>div.flip-container .front,body>div.flip-container .front .container{background:var(--bg)!important;min-height:100vh;transform:none!important;max-width:none!important;width:100%!important;margin:0!important;padding:0!important}
 body>div.flip-container .front .container{padding:0!important}
