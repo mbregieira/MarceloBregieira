@@ -1,27 +1,35 @@
 ---
-title: "Projetos & Investigação"
-description: "Projetos técnicos independentes e áreas de investigação."
+title: "Projetos"
+description: "Quatro ferramentas e projetos de investigação selecionados."
 ---
 
-Esta secção apresenta trabalho técnico independente, experiências e investigação. Um projeto só é descrito como produto disponibilizado quando esse estado é explicitamente indicado.
+Estes são os quatro projetos que selecionei para apresentar. Cada cartão liga diretamente ao respetivo repositório de código.
 
-## MagicGuess
+<div class="project-grid">
+  <a class="project-card" href="https://github.com/mbregieira/MagicGuess" target="_blank" rel="noopener noreferrer">
+    <span class="project-number">01 / PYTHON · DFIR · AUDITORIA DE PASSWORDS</span>
+    <h2>MagicGuess <span>↗</span></h2>
+    <p>Gerador de wordlists e PIN lists baseado no perfil de um alvo, desenvolvido para contextos de informática forense e penetration testing autorizado. Privilegia padrões de passwords realistas e geração controlada, em vez de grandes listas de baixa qualidade.</p>
+    <span class="project-link">Ver repositório →</span>
+  </a>
+  <a class="project-card" href="https://github.com/mbregieira/RockYouTUGA" target="_blank" rel="noopener noreferrer">
+    <span class="project-number">02 / INVESTIGAÇÃO DE PASSWORDS · WORDLIST</span>
+    <h2>RockYouTUGA <span>↗</span></h2>
+    <p>Wordlist de passwords construída através da agregação e tratamento de vários conjuntos de dados de credenciais expostas, com remoção de duplicados e ordenação por frequência observada, para investigação de segurança e auditoria de passwords.</p>
+    <span class="project-link">Ver repositório →</span>
+  </a>
+  <a class="project-card" href="https://github.com/mbregieira/UserEnum" target="_blank" rel="noopener noreferrer">
+    <span class="project-number">03 / PYTHON · SEGURANÇA WEB</span>
+    <h2>UserEnum <span>↗</span></h2>
+    <p>Ferramenta leve para análise temporal de respostas HTTP durante testes de enumeração de utilizadores. Mede tempos de resposta, tamanho do conteúdo e códigos HTTP em pedidos repetidos com uma password fixa, permitindo avaliar diferenças que possam revelar a existência de usernames.</p>
+    <span class="project-link">Ver repositório →</span>
+  </a>
+  <a class="project-card" href="https://github.com/mbregieira/PowershellReverseShell" target="_blank" rel="noopener noreferrer">
+    <span class="project-number">04 / PYTHON · POWERSHELL · RED TEAM</span>
+    <h2>PowerShell Reverse Shell <span>↗</span></h2>
+    <p>Utilitário de linha de comandos em Python que constrói um comando PowerShell TCP reverse shell a partir de um endereço IP e porto, codificando-o em Base64 UTF-16LE para exercícios em laboratório e atividades de Red Team autorizadas.</p>
+    <span class="project-link">Ver repositório →</span>
+  </a>
+</div>
 
-Projeto de investigação em linha de comandos para geração de wordlists e PIN lists contextuais a partir de dados de perfil fornecidos pelo utilizador. O objetivo é apoiar auditorias de passwords e testes de segurança controlados.
-
-## Forensic Transcriber
-
-Fluxo local de transcrição baseado em modelos de reconhecimento de voz como Whisper e Faster-Whisper, com atenção às limitações práticas de processamento e aceleração por hardware.
-
-## Investigação de segurança
-
-Estudo e experimentação contínuos em áreas como:
-
-- Segurança de Active Directory e análise de caminhos de ataque
-- Vulnerabilidades em aplicações web e desenvolvimento seguro
-- Ferramentas de Red Team, deteção e segurança operacional
-- Artefactos de informática forense e fluxos de investigação
-
-## Divulgação responsável
-
-A investigação é realizada em ambientes controlados ou dentro de âmbitos expressamente autorizados. A comunicação de vulnerabilidades segue processos de divulgação responsável.
+Todas as ferramentas destinam-se a laboratórios controlados, avaliações de segurança autorizadas e investigação legítima. A sua utilização deve limitar-se a âmbitos expressamente autorizados.
