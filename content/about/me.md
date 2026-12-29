@@ -4,16 +4,40 @@ date: 2026-03-10T20:01:03Z
 draft: false
 ---
 
-Hi! I’m Marcelo Bregieira, a Cybersecurity Engineer and First Sergeant in the Portuguese National Guard (GNR), working as digital forensics team leader.
+## Cybersecurity professional focused on offensive security
 
-<!--more-->
+I am a cybersecurity professional with a degree in **Computer Engineering**, focused on offensive security, technical analysis and understanding how systems behave under attack. I combine a hands-on approach to security assessments with a continuous interest in research and the development of offensive capabilities.
 
-I hold the Certified Penetration Testing Specialist (CPTS) certification from Hack The Box, and I have a strong passion in offensive security, vulnerability research, and real-world security challenges.
+## Offensive Security & research
 
-This blog is mainly dedicated to technical write-ups from Capture The Flag (CTF) challenges, labs, and other hands-on cybersecurity exercises. My goal is to document methodologies, tools, and lessons learned while solving these challenges, in a way that can help others improve their technical skills.
+My main focus is **Offensive Security, Red Team Operations and Adversary Emulation**. I am particularly interested in understanding systems at a deeper level, developing offensive capabilities and researching modern attack techniques.
 
-Occasionally, I will also explore other topics related to cybersecurity, such as digital forensics, investigative techniques, and security research.
+- Red Team Operations and Adversary Emulation
+- Internal and External Penetration Testing
+- Active Directory and Windows environment assessments
+- Exploit Development and Evasion Techniques
+- Command and Control (C2) Frameworks
+- Web Application and API Security
+- Windows Internals, low-level programming and process injection
 
-Cybersecurity is a constantly evolving field, and continuous learning is essential. Through this blog, I hope to share knowledge, document my learning journey, and contribute to a stronger and safer digital ecosystem.
+## Technical toolkit
 
-For contact me: mbregieira@hotmail.com
+**Programming and scripting:** C, C++, Python, PowerShell and Bash.
+
+**Platforms:** Windows, Linux and Kali Linux.
+
+**Security tooling:** Burp Suite, Nmap, Metasploit, Impacket, BloodHound, Hashcat, Sliver and Adaptix.
+
+## Certifications
+
+- **OSCP** — OffSec Certified Professional
+- **CPTS** — Certified Penetration Testing Specialist, Hack The Box
+- **CRTO** — Certified Red Team Operator, Zero-Point Security
+
+## Approach
+
+I value technical depth, repeatable methodologies and clear communication. Whether assessing an application, an Active Directory environment or an infrastructure, the goal is to identify realistic attack paths, demonstrate their impact and deliver evidence-based findings that help reduce risk.
+
+All security assessments are performed with explicit authorisation and a clearly agreed scope.
+
+For contact: [mbregieira@hotmail.com](mailto:mbregieira@hotmail.com)
