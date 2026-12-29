@@ -1,6 +1,16 @@
 # baseURL = 'https://marcelobregieira.com/'
 languageCode = 'en-us'
-title = 'My Cybersecurity Blog'
+
+[languages.en]
+languageCode = "en-us"
+languageName = "English"
+weight = 1
+
+[languages.pt]
+languageCode = "pt-pt"
+languageName = "Português"
+weight = 2
+title = 'Marcelo Bregieira | Cybersecurity Engineer'
 theme = 'dream'
 defaultContentLanguage = "en"
 enableRobotsTXT = true
@@ -14,11 +24,11 @@ darkTheme = "forest"
 # backgroundImage = "me/background.jpg"
 # backgroundImageDark = ""
 
-author = "Dream"
-description = ""
+author = "Marcelo Bregieira"
+description = "Cybersecurity Engineer and Penetration Tester. Security assessments, penetration testing and research."
 avatar = "icone.png"
-headerTitle = "MB Cybersecurity Blog"
-motto = "For a safer digital world!"
+headerTitle = "Marcelo Bregieira"
+motto = "Cybersecurity · Research · Knowledge"
 
 # footerBottomText = ""
 
