@@ -1,6 +1,5 @@
 # baseURL = 'https://marcelobregieira.com/'
 title = 'Marcelo Bregieira | Cybersecurity Engineer'
-theme = 'dream'
 languageCode = "en-us"
 defaultContentLanguage = "en"
 enableRobotsTXT = true
@@ -58,6 +57,3 @@ reorderShares = [""]
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
-
-[params.Advanced]
-customCSS = ["css/content.css"]
