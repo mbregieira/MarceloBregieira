@@ -1,6 +1,8 @@
 ---
 title: "About"
 description: "Offensive security, Red Team operations and digital forensics."
+layout: about
+
 ---
 
 ## Cybersecurity professional with an investigative background

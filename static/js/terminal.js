@@ -8,8 +8,8 @@
       cmd: 'whoami',
       lines: [
         '<span class="term-highlight">Marcelo Bregieira</span>',
-        'Offensive Security | Red Team | Penetration Testing',
-        '<span class="term-muted">Cybersecurity professional · Digital Forensics</span>'
+        'Red Team Operator | Penetration Tester',
+        '<span class="term-muted">Cybersecurity Engineer · Digital Forensics</span>'
       ]
     },
     {
@@ -18,16 +18,16 @@
         'Red Team Operations & Adversary Emulation',
         'Internal & External Penetration Testing',
         'Active Directory & Windows Security',
-        'Exploit Development · Evasion Techniques',
-        'C2 Frameworks · Web Application & API Security'
+        'Exploit Development · Evasion Techniques'
       ]
     },
     {
       cmd: 'ls -la ./research',
       lines: [
-        'drwxr-xr-x  MagicGuess/',
-        'drwxr-xr-x  Windows-Internals/',
-        'drwxr-xr-x  Offensive-Security-Research/'
+        'total 12',
+        'drwxr-xr-x  2 marcelo marcelo 4096 MagicGuess/',
+        'drwxr-xr-x  2 marcelo marcelo 4096 Windows-Internals/',
+        'drwxr-xr-x  2 marcelo marcelo 4096 Offensive-Security-Research/'
       ]
     },
     {
@@ -39,13 +39,9 @@
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const wait = ms => new Promise(resolve => window.setTimeout(resolve, ms));
 
-  function renderStatic() {
-    command.textContent = 'echo $STATUS';
-    output.innerHTML = '<span class="term-success">Available for selected projects</span>';
-  }
-
   if (reducedMotion) {
-    renderStatic();
+    command.textContent = 'whoami';
+    output.innerHTML = sessions[0].lines.map(line => '<span class="term-row">' + line + '</span>').join('');
     return;
   }
 
@@ -66,8 +62,8 @@
       const session = sessions[index % sessions.length];
       output.innerHTML = '';
       await typeCommand(session.cmd);
+      if (stopped) return;
       await wait(280);
-
       output.innerHTML = session.lines
         .map(line => '<span class="term-row">' + line + '</span>')
         .join('');
@@ -78,8 +74,6 @@
 
   run();
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden) {
-      stopped = true;
-    }
+    if (document.hidden) stopped = true;
   }, { once: true });
 })();
