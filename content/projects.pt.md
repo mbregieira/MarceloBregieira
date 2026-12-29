@@ -1,35 +1,35 @@
 ---
 title: "Projetos"
-description: "Quatro ferramentas e projetos de investigação selecionados."
+description: "Uma seleção de ferramentas e investigação em segurança ofensiva e informática forense."
 ---
 
-Estes são os quatro projetos que selecionei para apresentar. Cada cartão liga diretamente ao respetivo repositório de código.
+Quatro repositórios públicos. Cada projeto tem um propósito distinto, desde auditoria de passwords baseada em perfis a testes de segurança Web e pequenas ferramentas de Red Team.
 
 <div class="project-grid">
   <a class="project-card" href="https://github.com/mbregieira/MagicGuess" target="_blank" rel="noopener noreferrer">
-    <span class="project-number">01 / PYTHON · DFIR · AUDITORIA DE PASSWORDS</span>
+    <div class="project-card-top"><span class="project-number">01</span><span class="project-category">DFIR / AUDITORIA DE PASSWORDS</span></div>
     <h2>MagicGuess <span>↗</span></h2>
-    <p>Gerador de wordlists e PIN lists baseado no perfil de um alvo, desenvolvido para contextos de informática forense e penetration testing autorizado. Privilegia padrões de passwords realistas e geração controlada, em vez de grandes listas de baixa qualidade.</p>
-    <span class="project-link">Ver repositório →</span>
+    <p>Gerador de wordlists e PIN lists baseado no perfil de um alvo, destinado à informática forense e penetration testing. Gera candidatos a partir de nomes, relações, palavras-chave, endereços de email e datas relevantes, com combinações controladas e priorização.</p>
+    <div class="project-card-bottom"><span>PYTHON</span><strong>Explorar repositório <b>→</b></strong></div>
   </a>
   <a class="project-card" href="https://github.com/mbregieira/RockYouTUGA" target="_blank" rel="noopener noreferrer">
-    <span class="project-number">02 / INVESTIGAÇÃO DE PASSWORDS · WORDLIST</span>
+    <div class="project-card-top"><span class="project-number">02</span><span class="project-category">INVESTIGAÇÃO / WORDLIST</span></div>
     <h2>RockYouTUGA <span>↗</span></h2>
-    <p>Wordlist de passwords construída através da agregação e tratamento de vários conjuntos de dados de credenciais expostas, com remoção de duplicados e ordenação por frequência observada, para investigação de segurança e auditoria de passwords.</p>
-    <span class="project-link">Ver repositório →</span>
+    <p>Wordlist portuguesa de passwords compilada a partir de vários conjuntos de dados de credenciais expostas. A lista final elimina duplicados e ordena as passwords únicas por frequência observada, colocando primeiro as mais comuns.</p>
+    <div class="project-card-bottom"><span>WORDLIST</span><strong>Explorar repositório <b>→</b></strong></div>
   </a>
   <a class="project-card" href="https://github.com/mbregieira/UserEnum" target="_blank" rel="noopener noreferrer">
-    <span class="project-number">03 / PYTHON · SEGURANÇA WEB</span>
+    <div class="project-card-top"><span class="project-number">03</span><span class="project-category">SEGURANÇA DE APLICAÇÕES WEB</span></div>
     <h2>UserEnum <span>↗</span></h2>
-    <p>Ferramenta leve para análise temporal de respostas HTTP durante testes de enumeração de utilizadores. Mede tempos de resposta, tamanho do conteúdo e códigos HTTP em pedidos repetidos com uma password fixa, permitindo avaliar diferenças que possam revelar a existência de usernames.</p>
-    <span class="project-link">Ver repositório →</span>
+    <p>Ferramenta Python para análise temporal de usernames em avaliações de segurança Web autorizadas. Envia pedidos repetidos com uma password fixa e compara tempos de resposta, tamanho do conteúdo e códigos HTTP para identificar possíveis indicadores de enumeração de utilizadores.</p>
+    <div class="project-card-bottom"><span>PYTHON</span><strong>Explorar repositório <b>→</b></strong></div>
   </a>
   <a class="project-card" href="https://github.com/mbregieira/PowershellReverseShell" target="_blank" rel="noopener noreferrer">
-    <span class="project-number">04 / PYTHON · POWERSHELL · RED TEAM</span>
+    <div class="project-card-top"><span class="project-number">04</span><span class="project-category">RED TEAM / POWERSHELL</span></div>
     <h2>PowerShell Reverse Shell <span>↗</span></h2>
-    <p>Utilitário de linha de comandos em Python que constrói um comando PowerShell TCP reverse shell a partir de um endereço IP e porto, codificando-o em Base64 UTF-16LE para exercícios em laboratório e atividades de Red Team autorizadas.</p>
-    <span class="project-link">Ver repositório →</span>
+    <p>Utilitário Python de linha de comandos que constrói um comando PowerShell TCP reverse shell a partir de um endereço IP e porto, codificando-o em Base64 UTF-16LE para exercícios em laboratório controlado.</p>
+    <div class="project-card-bottom"><span>PYTHON · POWERSHELL</span><strong>Explorar repositório <b>→</b></strong></div>
   </a>
 </div>
 
-Todas as ferramentas destinam-se a laboratórios controlados, avaliações de segurança autorizadas e investigação legítima. A sua utilização deve limitar-se a âmbitos expressamente autorizados.
+Estes repositórios destinam-se a investigação de segurança, aprendizagem e avaliações autorizadas. A sua utilização deve limitar-se a um âmbito legal e expressamente autorizado.
