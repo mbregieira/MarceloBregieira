@@ -1,23 +1,21 @@
 ---
 title: "Sobre"
-description: "Segurança ofensiva, operações Red Team e informática forense."
+description: "Segurança ofensiva, operações Red Team e investigação técnica."
 layout: about
 
 ---
 
-## Profissional de cibersegurança com experiência de investigação
+## Profissional de cibersegurança focado em segurança ofensiva
 
-Sou profissional de cibersegurança, com formação em Engenharia Informática e experiência na área da aplicação da lei. O meu percurso combina segurança ofensiva, investigação técnica e uma abordagem prática ao funcionamento dos sistemas perante atividades maliciosas.
+Sou profissional de cibersegurança, licenciado em **Engenharia Informática**, com um percurso focado em segurança ofensiva, análise técnica e compreensão aprofundada do funcionamento dos sistemas. Combino uma abordagem prática à avaliação de segurança com interesse contínuo em investigação e desenvolvimento de capacidades ofensivas.
 
-Exerço funções na **Guarda Nacional Republicana (GNR)**, com experiência profissional em **Informática Forense e investigação criminal**. Esta componente confere-me uma perspetiva investigativa sobre incidentes de segurança, técnicas utilizadas por atacantes, artefactos digitais e análise suportada por evidência.
-
-## Segurança ofensiva e investigação
+## Offensive Security e investigação
 
 O meu principal foco é **Offensive Security, operações Red Team e Adversary Emulation**. Interessa-me particularmente compreender os sistemas em profundidade, desenvolver capacidades ofensivas e investigar técnicas de ataque atuais.
 
 - Operações Red Team e Adversary Emulation
 - Penetration Testing interno e externo
-- Active Directory e segurança Windows
+- Avaliações de segurança de Active Directory e ambientes Windows
 - Exploit Development e técnicas de Evasion
 - Frameworks de Command and Control (C2)
 - Segurança de aplicações Web e APIs
@@ -39,6 +37,6 @@ O meu principal foco é **Offensive Security, operações Red Team e Adversary E
 
 ## Abordagem
 
-Valorizo a profundidade técnica, metodologias reproduzíveis e comunicação clara. Seja na avaliação de uma aplicação, de um ambiente Active Directory ou de um endpoint, o objetivo é produzir conclusões suportadas por evidência que permitam compreender a exposição e melhorar a segurança.
+Valorizo a profundidade técnica, metodologias reproduzíveis e comunicação clara. Seja na avaliação de uma aplicação, de um ambiente Active Directory ou de uma infraestrutura, o objetivo é identificar caminhos de ataque realistas, demonstrar o seu impacto e apresentar conclusões suportadas por evidência que permitam reduzir o risco.
 
-Todas as avaliações de segurança independentes são realizadas mediante autorização expressa e âmbito previamente acordado.
+Todas as avaliações de segurança são realizadas mediante autorização expressa e âmbito previamente acordado.
