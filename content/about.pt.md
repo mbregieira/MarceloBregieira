@@ -1,6 +1,7 @@
 ---
 title: "Sobre"
 description: "Segurança ofensiva, operações Red Team e informática forense."
+type: about
 ---
 
 ## Profissional de cibersegurança com experiência de investigação
