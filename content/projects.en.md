@@ -1,35 +1,35 @@
 ---
 title: "Projects"
-description: "Four selected open-source tools and research projects."
+description: "A selection of tools and research built around offensive security and digital investigations."
 ---
 
-These are the four projects I have selected to present here. Each card links directly to its source repository.
+Four public repositories. Each project has a distinct purpose, from profile-driven password auditing to web security testing and small Red Team utilities.
 
 <div class="project-grid">
   <a class="project-card" href="https://github.com/mbregieira/MagicGuess" target="_blank" rel="noopener noreferrer">
-    <span class="project-number">01 / PYTHON · DFIR · PASSWORD AUDITING</span>
+    <div class="project-card-top"><span class="project-number">01</span><span class="project-category">DFIR / PASSWORD AUDITING</span></div>
     <h2>MagicGuess <span>↗</span></h2>
-    <p>A profile-based wordlist and PIN-list generator designed for digital forensics and authorised penetration testing. Focuses on realistic password patterns and controlled generation rather than large volumes of low-quality guesses.</p>
-    <span class="project-link">View repository →</span>
+    <p>A profile-based wordlist and PIN-list generator for digital forensics and penetration testing. Builds targeted candidates from names, relationships, keywords, email addresses and important dates, with controlled combinations and prioritisation.</p>
+    <div class="project-card-bottom"><span>PYTHON</span><strong>Explore repository <b>→</b></strong></div>
   </a>
   <a class="project-card" href="https://github.com/mbregieira/RockYouTUGA" target="_blank" rel="noopener noreferrer">
-    <span class="project-number">02 / PASSWORD RESEARCH · WORDLIST</span>
+    <div class="project-card-top"><span class="project-number">02</span><span class="project-category">PASSWORD RESEARCH / WORDLIST</span></div>
     <h2>RockYouTUGA <span>↗</span></h2>
-    <p>A curated password wordlist built by aggregating and processing multiple password-exposure datasets, removing duplicates and ordering entries by observed frequency for security research and password auditing.</p>
-    <span class="project-link">View repository →</span>
+    <p>A Portuguese password wordlist compiled from multiple credential-exposure datasets. The resulting list removes duplicates and ranks unique entries by observed frequency, placing more common passwords first.</p>
+    <div class="project-card-bottom"><span>WORDLIST</span><strong>Explore repository <b>→</b></strong></div>
   </a>
   <a class="project-card" href="https://github.com/mbregieira/UserEnum" target="_blank" rel="noopener noreferrer">
-    <span class="project-number">03 / PYTHON · WEB SECURITY</span>
+    <div class="project-card-top"><span class="project-number">03</span><span class="project-category">WEB APPLICATION SECURITY</span></div>
     <h2>UserEnum <span>↗</span></h2>
-    <p>A lightweight username timing tester. It measures HTTP response time, response size and status-code differences across repeated requests using one fixed password, helping assess potential username-enumeration behaviour in authorised tests.</p>
-    <span class="project-link">View repository →</span>
+    <p>A Python username timing tester for authorised web security assessments. Sends repeated requests with one fixed password and compares response times, response sizes and HTTP status codes to identify potential username-enumeration signals.</p>
+    <div class="project-card-bottom"><span>PYTHON</span><strong>Explore repository <b>→</b></strong></div>
   </a>
   <a class="project-card" href="https://github.com/mbregieira/PowershellReverseShell" target="_blank" rel="noopener noreferrer">
-    <span class="project-number">04 / PYTHON · POWERSHELL · RED TEAM</span>
+    <div class="project-card-top"><span class="project-number">04</span><span class="project-category">RED TEAM / POWERSHELL</span></div>
     <h2>PowerShell Reverse Shell <span>↗</span></h2>
-    <p>A small Python command-line utility that builds a PowerShell TCP reverse-shell command from an IP address and port, then encodes it as UTF-16LE Base64 for controlled lab and red-team exercises.</p>
-    <span class="project-link">View repository →</span>
+    <p>A lightweight Python CLI utility that builds a PowerShell TCP reverse-shell command from an IP address and port, then encodes it as UTF-16LE Base64 for controlled lab exercises.</p>
+    <div class="project-card-bottom"><span>PYTHON · POWERSHELL</span><strong>Explore repository <b>→</b></strong></div>
   </a>
 </div>
 
-All tools are intended for controlled labs, authorised security assessments and legitimate research. Use them only within an explicitly authorised scope.
+These repositories are presented for security research, education and authorised assessments. Use them only within a lawful and explicitly authorised scope.
