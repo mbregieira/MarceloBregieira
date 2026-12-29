@@ -5,11 +5,11 @@
   <header class="portfolio-nav">
     <a class="brand" href="{{ "/" | relLangURL }}"><span class="brand-mark">MB</span><span>MARCELO BREGIEIRA</span></a>
     <nav aria-label="Main navigation">
-      <a href="{{ if $pt }}/pt/about/{{ else }}/about/{{ end }}">{{ if $pt }}Sobre{{ else }}About{{ end }}</a>
-      <a href="{{ if $pt }}/pt/services/{{ else }}/services/{{ end }}">{{ if $pt }}Serviços{{ else }}Services{{ end }}</a>
-      <a href="{{ if $pt }}/pt/projects/{{ else }}/projects/{{ end }}">{{ if $pt }}Projetos{{ else }}Projects{{ end }}</a>
-      <a href="{{ if $pt }}/pt/posts/{{ else }}/posts/{{ end }}">Blog</a>
-      <a href="{{ if $pt }}/pt/contact/{{ else }}/contact/{{ end }}">{{ if $pt }}Contacto{{ else }}Contact{{ end }}</a>
+      <a href="{{ "about/" | relLangURL }}">{{ if $pt }}Sobre{{ else }}About{{ end }}</a>
+      <a href="{{ "services/" | relLangURL }}">{{ if $pt }}Serviços{{ else }}Services{{ end }}</a>
+      <a href="{{ "projects/" | relLangURL }}">{{ if $pt }}Projetos{{ else }}Projects{{ end }}</a>
+      <a href="{{ "posts/" | relLangURL }}">Blog</a>
+      <a href="{{ "contact/" | relLangURL }}">{{ if $pt }}Contacto{{ else }}Contact{{ end }}</a>
     </nav>
     <div class="language-switch"><a class="{{ if not $pt }}active{{ end }}" href="/">EN</a><span>/</span><a class="{{ if $pt }}active{{ end }}" href="/pt/">PT</a></div>
   </header>
@@ -49,7 +49,7 @@
     <div class="work-grid">
       <a class="work-card" href="{{ if $pt }}/pt/posts/{{ else }}/posts/{{ end }}"><span class="card-index">01 / WRITING</span><h3>{{ if $pt }}Artigos técnicos{{ else }}Technical writing{{ end }}</h3><p>{{ if $pt }}Notas técnicas, metodologias e aprendizagens práticas em cibersegurança.{{ else }}Technical notes, methodologies and hands-on cybersecurity learnings.{{ end }}</p><span class="card-link">{{ if $pt }}Explorar artigos{{ else }}Explore articles{{ end }} ↗</span></a>
       <a class="work-card" href="{{ if $pt }}/pt/about/{{ else }}/about/{{ end }}"><span class="card-index">02 / PROFILE</span><h3>{{ if $pt }}Experiência & competências{{ else }}Experience & expertise{{ end }}</h3><p>{{ if $pt }}Percurso profissional, áreas de especialização e certificações.{{ else }}Professional background, areas of expertise and certifications.{{ end }}</p><span class="card-link">{{ if $pt }}Conhecer percurso{{ else }}View profile{{ end }} ↗</span></a>
-      <a class="work-card" href="{{ if $pt }}/pt/reports/{{ else }}/reports/{{ end }}"><span class="card-index">03 / REPORTS</span><h3>{{ if $pt }}Relatórios demonstrativos{{ else }}Sample reports{{ end }}</h3><p>{{ if $pt }}Exemplos anonimizados de entregáveis e comunicação de risco.{{ else }}Illustrative examples of deliverables and risk communication.{{ end }}</p><span class="card-link">{{ if $pt }}Solicitar exemplos{{ else }}Request samples{{ end }} ↗</span></a>
+      <a class="work-card" href="{{ "reports/" | relLangURL }}"><span class="card-index">03 / REPORTS</span><h3>{{ if $pt }}Relatórios demonstrativos{{ else }}Sample reports{{ end }}</h3><p>{{ if $pt }}Exemplos anonimizados de entregáveis e comunicação de risco.{{ else }}Illustrative examples of deliverables and risk communication.{{ end }}</p><span class="card-link">{{ if $pt }}Solicitar exemplos{{ else }}Request samples{{ end }} ↗</span></a>
     </div>
   </section>
 
