@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="{{ site.LanguageCode }}" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+  <meta name="color-scheme" content="dark">
+  <title>{{ block "title" . }}{{ .Title }} | Marcelo Bregieira{{ end }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+  {{ block "css" . }}{{ end }}
+  <link rel="icon" href="{{ "favicon.ico" | relURL }}">
+</head>
+<body>
+  {{ $pt := eq site.Language.Lang "pt" }}
+  {{ if not .IsHome }}
+  <header class="site-header">
+    <a class="site-brand" href="{{ "/" | relLangURL }}"><span class="brand-mark">MB</span><span>MARCELO BREGIEIRA</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="{{ "about/" | relLangURL }}">{{ if $pt }}Sobre{{ else }}About{{ end }}</a>
+      <a href="{{ "services/" | relLangURL }}">{{ if $pt }}Serviços{{ else }}Services{{ end }}</a>
+      <a href="{{ "projects/" | relLangURL }}">{{ if $pt }}Projetos{{ else }}Projects{{ end }}</a>
+      <a href="{{ "reports/" | relLangURL }}">{{ if $pt }}Relatórios{{ else }}Reports{{ end }}</a>
+      <a href="{{ "posts/" | relLangURL }}">Blog</a>
+      <a href="{{ "contact/" | relLangURL }}">{{ if $pt }}Contacto{{ else }}Contact{{ end }}</a>
+    </nav>
+    <div class="language-switch"><a class="{{ if not $pt }}active{{ end }}" href="/">EN</a><span>/</span><a class="{{ if $pt }}active{{ end }}" href="/pt/">PT</a></div>
+  </header>
+  {{ end }}
+  {{ block "main" . }}{{ end }}
+  {{ if not .IsHome }}
+  <footer class="site-footer">
+    <span>© {{ now.Year }} Marcelo Bregieira</span>
+    <span>{{ if $pt }}Cibersegurança · Investigação · Conhecimento{{ else }}Cybersecurity · Research · Knowledge{{ end }}</span>
+    <a href="mailto:mbregieira@hotmail.com">MBREGIEIRA@HOTMAIL.COM ↗</a>
+  </footer>
+  {{ end }}
+  {{ block "js" . }}{{ end }}
+</body>
+</html>
