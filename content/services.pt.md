@@ -1,5 +1,5 @@
 ---
 title: "Serviços"
-description: "Serviços de segurança ofensiva, Red Team, Wi-Fi e avaliações técnicas."
+description: "Testes de penetração, análise de vulnerabilidades, operações Red Team e avaliações especializadas de segurança."
 layout: services
 ---
