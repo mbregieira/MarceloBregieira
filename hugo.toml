@@ -25,7 +25,7 @@ darkTheme = "forest"
 
 author = "Marcelo Bregieira"
 description = "Cybersecurity Engineer and Penetration Tester. Security assessments, penetration testing and research."
-avatar = "icone.png"
+avatar = "mb-fox.svg"
 headerTitle = "Marcelo Bregieira"
 motto = "Cybersecurity · Research · Knowledge"
 
@@ -39,7 +39,7 @@ email = "mbregieira@hotmail.com"
 
 siteStartYear = 2024
 
-favicon = "favicon.ico"
+favicon = "mb-fox.svg"
 
 # options
 stickyNav = true
