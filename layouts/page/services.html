@@ -70,6 +70,14 @@
     </article>
 
     <article class="service-card">
+      <div class="service-card-head"><span>08 / HUMAN SECURITY</span><span class="service-symbol">✉</span></div>
+      <h2>Phishing Simulation & Security Awareness</h2>
+      <p>{{ if $pt }}Exercícios controlados de phishing e engenharia social para avaliar como os colaboradores reconhecem e comunicam tentativas de fraude. As campanhas permitem identificar padrões de risco e reforçar a primeira linha de defesa da organização, sem culpabilizar os participantes.{{ else }}Controlled phishing and social engineering exercises to assess how employees recognise and report fraudulent attempts. Campaigns help identify risk patterns and strengthen the organisation’s first line of defence without blaming participants.{{ end }}</p>
+      <ul>{{ if $pt }}<li>Simulações de email phishing e spear phishing</li><li>Cenários BEC, links, anexos e QR codes</li><li>Medição de cliques, interações e reportes</li><li>Relatório de resultados e recomendações</li><li>Sessão de ciberhigiene adaptada ao público</li>{{ else }}<li>Email phishing and spear phishing simulations</li><li>BEC, link, attachment and QR-code scenarios</li><li>Measurement of clicks, interactions and reports</li><li>Results report and recommendations</li><li>Audience-tailored cyber hygiene session</li>{{ end }}</ul>
+      <span class="service-tag">PHISHING · HUMAN RISK · AWARENESS</span>
+    </article>
+
+    <article class="service-card">
       <div class="service-card-head"><span>07 / WIRELESS</span><span class="service-symbol">⌁</span></div>
       <h2>Wi-Fi Security Assessment</h2>
       <p>{{ if $pt }}Avaliação de segurança de redes sem fios em instalações autorizadas, com foco na configuração, autenticação, encriptação, segmentação e exposição a utilizadores não autorizados.{{ else }}Assessment of wireless networks at authorised locations, focusing on configuration, authentication, encryption, segmentation and exposure to unauthorised users.{{ end }}</p>
@@ -87,7 +95,7 @@
       <div><b>04</b><strong>{{ if $pt }}Debrief{{ else }}Debrief{{ end }}</strong><p>{{ if $pt }}Apresentação dos resultados e próximos passos.{{ else }}Results presentation and next steps.{{ end }}</p></div>
     </div>
   </section>
-  <section class="services-disclaimer">{{ if $pt }}Todos os trabalhos são realizados exclusivamente mediante autorização expressa e âmbito documentado. Testes intrusivos, engenharia social, DoS e ações suscetíveis de afetar sistemas de produção são excluídos, salvo autorização específica por escrito.{{ else }}All engagements are performed only with explicit authorisation and a documented scope. Intrusive testing, social engineering, DoS and actions that may affect production systems are excluded unless separately authorised in writing.{{ end }}</section>
+  <section class="services-disclaimer">{{ if $pt }}Todos os trabalhos são realizados exclusivamente mediante autorização expressa e âmbito documentado. Testes intrusivos, simulações de phishing e outras ações de engenharia social, DoS ou atividades suscetíveis de afetar sistemas de produção exigem autorização específica e salvaguardas previamente acordadas.{{ else }}All engagements are performed only with explicit authorisation and a documented scope. Intrusive testing, phishing simulations and other social engineering activities, DoS, or actions that may affect production systems require specific prior authorisation and agreed safeguards.{{ end }}</section>
   <div class="content-bottom"><a href="{{ "/" | relLangURL }}">← {{ if $pt }}Voltar ao início{{ else }}Back to home{{ end }}</a><a href="mailto:mbregieira@hotmail.com?subject=Security%20assessment%20enquiry">{{ if $pt }}Pedir proposta{{ else }}Request an assessment{{ end }} ↗</a></div>
 </main>
 {{ end }}
