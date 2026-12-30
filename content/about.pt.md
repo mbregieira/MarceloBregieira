@@ -7,7 +7,7 @@ layout: about
 
 ## Profissional de cibersegurança focado em segurança ofensiva
 
-Sou profissional de cibersegurança, licenciado em **Engenharia Informática**, com um percurso focado em segurança ofensiva, análise técnica e compreensão aprofundada do funcionamento dos sistemas. Combino uma abordagem prática à avaliação de segurança com interesse contínuo em investigação e desenvolvimento de capacidades ofensivas.
+Sou especialista em cibersegurança, licenciado em **Engenharia Informática**, com um percurso focado em segurança ofensiva. Combino uma abordagem prática à avaliação de segurança com interesse contínuo em investigação e desenvolvimento de capacidades ofensivas.
 
 ## Offensive Security e investigação
 
@@ -25,7 +25,7 @@ O meu principal foco é **Offensive Security, operações Red Team e Adversary E
 
 **Programação e scripting:** C, C++, Python, PowerShell e Bash.
 
-**Plataformas:** Windows, Linux e Kali Linux.
+**Plataformas:** Windows e Linux.
 
 **Ferramentas de segurança:** Burp Suite, Nmap, Metasploit, Impacket, BloodHound, Hashcat, Sliver e Adaptix.
 

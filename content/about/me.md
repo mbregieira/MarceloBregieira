@@ -6,7 +6,7 @@ draft: false
 
 ## Cybersecurity professional focused on offensive security
 
-I am a cybersecurity professional with a degree in **Computer Engineering**, focused on offensive security, technical analysis and understanding how systems behave under attack. I combine a hands-on approach to security assessments with a continuous interest in research and the development of offensive capabilities.
+I am a cybersecurity professional with a degree in **Computer Science**, focused on offensive security, technical analysis and understanding how systems behave under attack. I combine a hands-on approach to security assessments with a continuous interest in research and the development of offensive capabilities.
 
 ## Offensive Security & research
 
@@ -24,7 +24,7 @@ My main focus is **Offensive Security, Red Team Operations and Adversary Emulati
 
 **Programming and scripting:** C, C++, Python, PowerShell and Bash.
 
-**Platforms:** Windows, Linux and Kali Linux.
+**Platforms:** Windows and Linux.
 
 **Security tooling:** Burp Suite, Nmap, Metasploit, Impacket, BloodHound, Hashcat, Sliver and Adaptix.
 
