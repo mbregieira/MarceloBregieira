@@ -1,5 +1,5 @@
 ---
 title: "Services"
-description: "Offensive security, Red Team, Wi-Fi and technical security assessments."
+description: "Penetration testing, vulnerability assessments, Red Team engagements and specialist security testing."
 layout: services
 ---
