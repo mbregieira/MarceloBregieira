@@ -40,3 +40,17 @@ body>div.flip-container .front .container{padding:0!important}
 @keyframes term-in{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:600px){.terminal-body{min-height:240px;padding:20px 14px;font-size:10px}.terminal-output{min-height:112px}}
 @media(prefers-reduced-motion:reduce){.term-row{animation:none}.cursor{animation:none}}
+
+/* Homepage services overview */
+.home-services{padding:82px 0 24px;border-top:1px solid var(--line)}
+.home-services .section-heading{margin-bottom:28px}
+.home-services-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.home-service-card{display:flex;flex-direction:column;min-height:218px;padding:22px;background:var(--panel);border:1px solid var(--line);color:var(--text);text-decoration:none;transition:border-color .2s,transform .2s}
+.home-service-card:hover{border-color:#3a826f;transform:translateY(-3px)}
+.home-service-card h3{font-size:16px;line-height:1.4;margin:22px 0 8px}
+.home-service-card p{font-size:11px;line-height:1.8;color:var(--muted);margin:0 0 16px}
+.home-service-card .card-link{margin-top:auto}
+.home-service-featured{background:linear-gradient(145deg,#10251f,var(--panel) 70%);border-color:#315c50}
+.home-service-featured h3{color:var(--green)}
+@media(max-width:1000px){.home-services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.home-services{padding:64px 0 12px}.home-services-grid{grid-template-columns:1fr}.home-service-card{min-height:185px}}
