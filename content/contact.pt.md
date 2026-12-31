@@ -1,14 +1,14 @@
 ---
 title: "Contacto"
-description: "Contacto para testes de segurança autorizados e assuntos profissionais."
+description: "Para pedidos de avaliação de segurança, colaboração técnica e assuntos profissionais."
 ---
 
-## Vamos falar sobre uma avaliação de segurança
+## Tem um projeto ou uma questão de segurança?
 
-Para pedidos de informação sobre penetration testing, avaliações de segurança, colaboração em investigação ou oportunidades profissionais, poderá contactar-me por email.
+Se pretende avaliar a segurança de uma aplicação, rede ou ambiente empresarial, ou falar sobre uma possível colaboração técnica, pode entrar em contacto por email.
 
 **Email:** [mbregieira@hotmail.com](mailto:mbregieira@hotmail.com)
 
-Na mensagem inicial, indique uma breve descrição da organização, dos sistemas ou serviços abrangidos, dos objetivos e do prazo pretendido. Não envie credenciais, dados pessoais ou informação sensível dos sistemas no primeiro contacto.
+Para facilitar uma primeira análise do pedido, indique a organização, os sistemas ou serviços que pretende avaliar, o objetivo do trabalho e o prazo previsto. Nesta fase, não envie credenciais, dados pessoais ou informação sensível sobre os sistemas.
 
-Qualquer trabalho de testes exige autorização escrita e definição prévia do âmbito.
+Qualquer avaliação de segurança carece de autorização expressa e de um âmbito definido antes do início dos trabalhos.
