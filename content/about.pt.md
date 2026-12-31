@@ -1,33 +1,37 @@
 ---
 title: "Sobre"
-description: "Segurança ofensiva, operações Red Team e investigação técnica."
+description: "O meu percurso, áreas de especialização e trabalho em segurança ofensiva."
 layout: about
 
 ---
 
-## Profissional de cibersegurança focado em segurança ofensiva
+## Engenharia informática e segurança ofensiva
 
-Sou especialista em cibersegurança, licenciado em **Engenharia Informática**, com um percurso focado em segurança ofensiva. Combino uma abordagem prática à avaliação de segurança com interesse contínuo em investigação e desenvolvimento de capacidades ofensivas.
+Sou licenciado em **Engenharia Informática** e trabalho na área da cibersegurança, com especial interesse na vertente ofensiva. O meu trabalho e os meus estudos têm-se centrado em perceber como funcionam os sistemas, onde podem falhar e de que forma essas falhas podem ser exploradas num cenário real.
 
-## Offensive Security e investigação
+Interessa-me tanto a componente prática dos testes de segurança como a investigação técnica que permite compreender melhor vulnerabilidades, técnicas de ataque e mecanismos de defesa.
 
-O meu principal foco é **Offensive Security, operações Red Team e Adversary Emulation**. Interessa-me particularmente compreender os sistemas em profundidade, desenvolver capacidades ofensivas e investigar técnicas de ataque atuais.
+## Áreas de especialização
 
-- Operações Red Team e Adversary Emulation
-- Penetration Testing interno e externo
-- Avaliações de segurança de Active Directory e ambientes Windows
-- Exploit Development e técnicas de Evasion
+Dedico particular atenção a **Penetration Testing, operações Red Team e Adversary Emulation**. Procuro aprofundar o funcionamento dos sistemas e das técnicas utilizadas por atacantes, desde a identificação de uma vulnerabilidade até à exploração e avaliação do seu impacto.
+
+As áreas em que trabalho e que procuro aprofundar incluem:
+
+- Operações Red Team e simulação de adversários (*Adversary Emulation*)
+- Testes de intrusão a redes e sistemas, internos e externos
+- Segurança de Active Directory e ambientes Windows
+- Desenvolvimento de exploits e técnicas de evasão
 - Frameworks de Command and Control (C2)
 - Segurança de aplicações Web e APIs
-- Windows Internals, programação de baixo nível e process injection
+- Windows Internals, programação de baixo nível e *process injection*
 
 ## Ferramentas e tecnologias
 
 **Programação e scripting:** C, C++, Python, PowerShell e Bash.
 
-**Plataformas:** Windows e Linux.
+**Sistemas operativos:** Windows e Linux.
 
-**Ferramentas de segurança:** Burp Suite, Nmap, Metasploit, Impacket, BloodHound, Hashcat, Sliver e Adaptix.
+**Ferramentas:** Burp Suite, Nmap, Metasploit, Impacket, BloodHound, Hashcat, Sliver e Adaptix.
 
 ## Certificações
 
@@ -35,8 +39,10 @@ O meu principal foco é **Offensive Security, operações Red Team e Adversary E
 - **CPTS** — Certified Penetration Testing Specialist, Hack The Box
 - **CRTO** — Certified Red Team Operator, Zero-Point Security
 
-## Abordagem
+## Como trabalho
 
-Valorizo a profundidade técnica, metodologias reproduzíveis e comunicação clara. Seja na avaliação de uma aplicação, de um ambiente Active Directory ou de uma infraestrutura, o objetivo é identificar caminhos de ataque realistas, demonstrar o seu impacto e apresentar conclusões suportadas por evidência que permitam reduzir o risco.
+Num teste de segurança, não me interessa apenas identificar uma vulnerabilidade. É importante perceber se pode ser explorada, em que condições e que consequências poderá ter para a organização. Sempre que o âmbito do trabalho o permite, procuro também perceber como diferentes falhas se podem relacionar e abrir caminho a um ataque mais abrangente.
 
-Todas as avaliações de segurança são realizadas mediante autorização expressa e âmbito previamente acordado.
+Dou importância à validação técnica, à documentação das evidências e a recomendações que sejam claras e úteis para quem tem de corrigir os problemas. O resultado deve permitir perceber não só o que foi encontrado, mas também qual o risco e o que deve ser feito a seguir.
+
+Todos os trabalhos de avaliação de segurança são realizados com autorização expressa e dentro de um âmbito previamente definido.
